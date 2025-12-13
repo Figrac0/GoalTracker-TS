@@ -5,7 +5,7 @@ A modern, interactive goal management application built with **React + TypeScrip
 ## 📸 Project Preview
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Figrac0/GoalTracker-TS/main/src/assets/goals.jpg" width="450"/>
+  <img src="https://github.com/Figrac0/GoalTracker-TS/blob/main/src/assets/1.png" width="450"/>
 </p>
 
 ## ✨ Features
